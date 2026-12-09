@@ -24,7 +24,7 @@ screens, with **TTS voice announcements** and **key-triggered refresh**.
 
 | Part | Notes |
 |------|-------|
-| MCU board | NUCLEO-F413ZH (STM32F413ZH) |
+| board | uniknect-Gen1-Pro + NUCLEO-F413ZH (STM32F413ZH) |
 | Display | ST7735 SPI color LCD, 160×128, rotation 1 (landscape) |
 | Joystick | LCD expansion board five-way switch (TM-4175-B-B), wired to A3 = PC1 |
 | Audio | Quectel module (`quectel.Audio` with TTS support) |

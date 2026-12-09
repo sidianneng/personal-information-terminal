@@ -23,7 +23,7 @@
 
 | 部件 | 说明 |
 |------|------|
-| MCU 开发板 | NUCLEO-F413ZH（STM32F413ZH） |
+| 开发板 | uniknect-Gen1-Pro + NUCLEO-F413ZH（STM32F413ZH） |
 | 显示屏 | ST7735 SPI 彩屏，160×128，旋转 1（横屏） |
 | 摇杆 | LCD 拓展板五向摇杆（TM-4175-B-B），接 A3 = PC1 |
 | 音频 | Quectel 模组（`quectel.Audio` TTS 支持） |
