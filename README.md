@@ -1,4 +1,4 @@
-# Personal Information Terminal（个人信息终端）
+# 个人信息终端 | [Personal Information Terminal](./README-EN.md)
 
 基于 **NUCLEO-F413ZH** + **MicroPython** 的多功能信息终端。通过 LCD 彩屏与五向摇杆，
 在 **天气 / 油价 / 新闻** 三个页面间切换，支持 **TTS 语音播报** 与 **按键重刷**。
